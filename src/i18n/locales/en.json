@@ -86,7 +86,7 @@
         "descricao": "Personalized academic learning platform with AI, courses, learning paths, and progress tracking.",
         "detalhes": "Full-stack application featuring user authentication, role-based access control, course and lesson management, video playback, learning paths, and AI integration. The project uses a separate frontend, API, and database architecture, with the frontend deployed on Vercel, the backend on Render, and PostgreSQL on Neon.",
         "techs": ["React", "Node.js", "Express", "PostgreSQL", "Sequelize"],
-        "link": "https://mentoria-sa.vercel.app/cadastro",
+        "link": "https://mentoria-sa.vercel.app/",
         "textoLink": "Access the Platform",
         "linkGithub": "https://github.com/ClauSalomoni/mentoria-sa"
       },
